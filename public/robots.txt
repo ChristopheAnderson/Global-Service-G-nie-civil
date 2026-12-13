@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /gallery-preview.html
+
+Sitemap: https://global-service-genie-civil.vercel.app/sitemap.xml

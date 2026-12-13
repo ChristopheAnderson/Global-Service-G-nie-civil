@@ -2,27 +2,193 @@
 <html lang="fr" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/logo-icon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    
+
+    <!-- Icons & PWA Manifest -->
+    <link rel="icon" type="image/svg+xml" href="/logo-icon.svg" />
+    <link rel="apple-touch-icon" href="/logo-icon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#0F172A" />
+
+    <!-- Canonical & Crawlers -->
+    <link rel="canonical" href="https://global-service-genie-civil.vercel.app/" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
     <!-- Primary Meta Tags -->
-    <title>Global Service – Génie Civil & BTP au Bénin | Construire aujourd'hui, bâtir le futur</title>
-    <meta name="title" content="Global Service – Génie Civil & BTP au Bénin | Construire aujourd'hui, bâtir le futur" />
-    <meta name="description" content="Entreprise leader de Bâtiment et Travaux Publics (BTP) et Génie Civil au Bénin. Construction de bâtiments modernes, voiries, ouvrages d'art, études techniques et rénovations d'envergure à Cotonou et sur tout le territoire national." />
-    <meta name="keywords" content="Entreprise BTP au Bénin, génie civil au Bénin, construction bâtiment Cotonou, entreprise de construction Bénin, travaux publics Bénin, ingénierie structure Bénin, Global Service génie civil" />
+    <title>Global Service – Génie Civil &amp; BTP au Bénin | Construction &amp; Travaux Publics à Cotonou</title>
+    <meta name="title" content="Global Service – Génie Civil &amp; BTP au Bénin | Construction &amp; Travaux Publics à Cotonou" />
+    <meta name="description" content="Global Service – Génie Civil, entreprise leader de BTP et construction au Bénin (Gbégamè, Cotonou). Bâtiments modernes, ouvrages d'art, voiries VRD, études techniques BIM, fondations spéciales et rénovations sur tout le territoire béninois." />
+    <meta name="keywords" content="Entreprise BTP au Bénin, génie civil au Bénin, construction bâtiment Cotonou, entreprise de construction Bénin, travaux publics Bénin, ingénierie structure Cotonou, bureau d'études BTP Bénin, VRD assainissement Cotonou, Global Service génie civil, Gbégamè Cotonou" />
     <meta name="author" content="Global Service – Génie Civil" />
+    <meta name="language" content="French" />
 
-    <!-- Open Graph / Facebook -->
+    <!-- Local SEO / Geo Meta Tags (Cotonou, Bénin) -->
+    <meta name="geo.region" content="BJ-LI" />
+    <meta name="geo.placename" content="Cotonou, Gbégamè, Bénin" />
+    <meta name="geo.position" content="6.3561359;2.4275849" />
+    <meta name="ICBM" content="6.3561359, 2.4275849" />
+
+    <!-- Open Graph / Facebook / LinkedIn / WhatsApp -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://globalservice-geniecivil.bj/" />
-    <meta property="og:title" content="Global Service – Génie Civil & BTP au Bénin" />
-    <meta property="og:description" content="Excellence, rigueur technique et maîtrise architecturale pour vos projets de construction et d'infrastructures au Bénin." />
-    <meta property="og:image" content="/images/og-image.jpg" />
+    <meta property="og:locale" content="fr_BJ" />
+    <meta property="og:site_name" content="Global Service – Génie Civil" />
+    <meta property="og:url" content="https://global-service-genie-civil.vercel.app/" />
+    <meta property="og:title" content="Global Service – Génie Civil &amp; BTP au Bénin | Construire aujourd'hui, bâtir le futur" />
+    <meta property="og:description" content="Excellence, rigueur technique et maîtrise architecturale pour vos projets de construction de bâtiments, travaux publics, VRD et génie civil au Bénin." />
+    <meta property="og:image" content="https://global-service-genie-civil.vercel.app/images/btp-asset-02.jpg" />
+    <meta property="og:image:secure_url" content="https://global-service-genie-civil.vercel.app/images/btp-asset-02.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Chantier et ingénierie BTP – Global Service Génie Civil au Bénin" />
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:title" content="Global Service – Génie Civil & BTP au Bénin" />
-    <meta property="twitter:description" content="Excellence, rigueur technique et maîtrise architecturale pour vos projets de construction et d'infrastructures au Bénin." />
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://global-service-genie-civil.vercel.app/" />
+    <meta name="twitter:title" content="Global Service – Génie Civil &amp; BTP au Bénin" />
+    <meta name="twitter:description" content="Entreprise leader de Bâtiment, Travaux Publics et Génie Civil à Cotonou et au Bénin. Demandez votre devis technique ou simulez votre budget BTP." />
+    <meta name="twitter:image" content="https://global-service-genie-civil.vercel.app/images/btp-asset-02.jpg" />
+    <meta name="twitter:image:alt" content="Global Service – Génie Civil et Construction au Bénin" />
+
+    <!-- Structured Data (JSON-LD) for Google Rich Results & Local SEO -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "GeneralContractor",
+            "@id": "https://global-service-genie-civil.vercel.app/#organization",
+            "name": "Global Service – Génie Civil",
+            "alternateName": "Global Service BTP Bénin",
+            "url": "https://global-service-genie-civil.vercel.app/",
+            "logo": "https://global-service-genie-civil.vercel.app/logo-icon.svg",
+            "image": [
+              "https://global-service-genie-civil.vercel.app/images/btp-asset-02.jpg",
+              "https://global-service-genie-civil.vercel.app/images/btp-asset-03.jpg",
+              "https://global-service-genie-civil.vercel.app/images/btp-asset-04.jpg"
+            ],
+            "description": "Entreprise de référence en Bâtiment, Travaux Publics (BTP) et Génie Civil au Bénin. Construction de bâtiments modernes, ouvrages d'art, voiries VRD, études techniques BIM et rénovations.",
+            "telephone": "+22997000000",
+            "email": "contact@globalservice-geniecivil.bj",
+            "priceRange": "$$$",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Rue des Missions, Gbégamè",
+              "addressLocality": "Cotonou",
+              "addressRegion": "Littoral",
+              "addressCountry": "BJ"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 6.3561359,
+              "longitude": 2.4275849
+            },
+            "hasMap": "https://www.google.com/maps/place/Global+Service+%E2%80%93+G%C3%A9nie+civil/@6.3561359,2.4275849,17z/data=!3m1!4b1!4m6!3m5!1s0x102355bc82777863:0x6205e8910aba809e!8m2!3d6.3561359!4d2.4275849!16s%2Fg%2F11y09b_7_1",
+            "areaServed": [
+              { "@type": "Country", "name": "Bénin" },
+              { "@type": "City", "name": "Cotonou" },
+              { "@type": "City", "name": "Abomey-Calavi" },
+              { "@type": "City", "name": "Porto-Novo" },
+              { "@type": "City", "name": "Ouidah" },
+              { "@type": "City", "name": "Parakou" }
+            ],
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "07:30",
+                "closes": "18:30"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Saturday",
+                "opens": "08:30",
+                "closes": "13:00"
+              }
+            ],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Services BTP & Génie Civil au Bénin",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Construction de Bâtiments (Gros Œuvre & Second Œuvre)",
+                    "description": "Résidences de prestige, immeubles de bureaux R+4 à R+12, complexes commerciaux et hôteliers aux normes Eurocodes 2 et BAEL 91."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Génie Civil & Ouvrages d'Art",
+                    "description": "Ponts, dalots cadres armés, châteaux d'eau, murs de soutènement et fondations profondes en sols côtiers et lagunaires."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Travaux Publics, Voiries & VRD",
+                    "description": "Aménagement de chaussées, pavage, bitumage, réseaux d'assainissement et drainage pluvial urbain."
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Études Techniques, Ingénierie Structure & BIM",
+                    "description": "Notes de calcul béton armé, modélisation BIM, études géotechniques et maîtrise d'œuvre d'exécution."
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://global-service-genie-civil.vercel.app/#website",
+            "url": "https://global-service-genie-civil.vercel.app/",
+            "name": "Global Service – Génie Civil",
+            "description": "Site officiel de Global Service – Génie Civil & BTP au Bénin",
+            "inLanguage": "fr-BJ",
+            "publisher": {
+              "@id": "https://global-service-genie-civil.vercel.app/#organization"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quels types de projets réalise Global Service – Génie Civil au Bénin ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Global Service – Génie Civil réalise des constructions de bâtiments résidentiels et tertiaires (villas modernes, immeubles R+4 à R+12), des ouvrages d'art et de génie civil (ponts, dalots, fondations spéciales), des travaux publics et VRD ainsi que des études techniques BIM."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Où se situe le siège de Global Service – Génie Civil ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Notre siège est situé Rue des Missions, Gbégamè, à Cotonou en République du Bénin. Nous intervenons à Cotonou, Abomey-Calavi, Porto-Novo, Ouidah, Parakou et sur l'ensemble du territoire béninois."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Comment obtenir un devis ou estimer le coût d'un projet de construction au Bénin ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Vous pouvez utiliser notre simulateur de budget BTP en ligne pour obtenir une première estimation selon la surface et la nature du sol, ou demander un devis technique détaillé directement via notre formulaire de contact ou par WhatsApp."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
 
     <!-- Google Fonts: Sora & Manrope -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,7 +197,20 @@
   </head>
   <body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-amber-500/20 selection:text-slate-900 overflow-x-hidden">
     <div id="root"></div>
+    <noscript>
+      <div style="max-width: 960px; margin: 40px auto; padding: 24px; font-family: sans-serif; color: #0f172a;">
+        <h1>Global Service – Génie Civil &amp; BTP au Bénin</h1>
+        <p>Construire aujourd'hui, bâtir le futur. Entreprise de référence en Bâtiment, Travaux Publics (BTP) et Génie Civil basée à Gbégamè, Cotonou, République du Bénin.</p>
+        <h2>Nos Services BTP &amp; Génie Civil</h2>
+        <ul>
+          <li>Construction de bâtiments résidentiels, immeubles de bureaux et complexes commerciaux</li>
+          <li>Génie civil, ouvrages d'art, ponts, dalots, châteaux d'eau et fondations spéciales</li>
+          <li>Travaux publics, voiries, assainissement et VRD</li>
+          <li>Études techniques, ingénierie structure, BIM et réhabilitation</li>
+        </ul>
+        <p>Adresse : Rue des Missions, Gbégamè, Cotonou, Bénin — Email : contact@globalservice-geniecivil.bj</p>
+      </div>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
-

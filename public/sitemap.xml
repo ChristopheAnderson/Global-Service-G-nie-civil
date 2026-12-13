@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://global-service-genie-civil.vercel.app/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://global-service-genie-civil.vercel.app/images/btp-asset-02.jpg</image:loc>
+      <image:title>Global Service – Génie Civil &amp; Construction de Bâtiments au Bénin</image:title>
+      <image:geo_location>Cotonou, Bénin</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://global-service-genie-civil.vercel.app/images/btp-asset-03.jpg</image:loc>
+      <image:title>Génie Civil, Ouvrages d'Art et Fondations Spéciales – Cotonou</image:title>
+      <image:geo_location>Cotonou, Bénin</image:geo_location>
+    </image:image>
+  </url>
+</urlset>
